@@ -3,7 +3,11 @@ The account creation and sign in both use [ember-cli-gatekeeper](https://github.
 Account creation for Lasso is a simple four step process. To access the account creation route click register under the sign-in button on the sign-in route.
 
 1. Account Credentials (Who are you?)
-Enter in your name, email (this will be your username for the app), phone and password
+Here you will enter:
+* name - this is your display name
+* email - this will also serve as your username for logging into the app
+* phone 
+* password
 
 2. Description (What do you do?)
 Enter in a 150 character description of what you want other users to see about you
