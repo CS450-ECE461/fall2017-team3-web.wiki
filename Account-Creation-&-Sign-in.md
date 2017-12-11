@@ -1,6 +1,6 @@
 The account creation and sign in both use [ember-cli-gatekeeper](https://github.com/onehilltech/ember-cli-gatekeeper)
 
-Account creation for Lasso is a simple three step process:
+Account creation for Lasso is a simple four step process:
 
 1. Account Credentials (Who are you?)
 Enter in your name, email (this will be your username for the app), phone and password
