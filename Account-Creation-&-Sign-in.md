@@ -18,4 +18,5 @@ Enter up to three skills (comma separated)
 ## 4. Other (Show off your stuff)
 Make a link for your portfolio or upload a profile image (both not required)
 
+
 Once this process is completed you will be able to sign into Lasso using your email as a username and password respectively.
