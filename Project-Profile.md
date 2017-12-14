@@ -9,4 +9,4 @@ On A project's profile page, you will see:
 
 Furthermore, you can access collaborators profiles in the collaborators section. 
 
-There is currently not a feature to join projects.
+There is currently no ability to join projects.
