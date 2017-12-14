@@ -2,7 +2,7 @@
 
 Route `/#/profile` is where you can access your current logged in user's profile for Lasso as well as logging out. The profile route can easily be accessed by clicking the user icon on navigation bar at the bottom of the screen (second icon from the left).
 
-Here you can a display of: 
+Here you will obtain a display of: 
 * your profile image
 * your name
 * your skills
