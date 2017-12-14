@@ -9,4 +9,4 @@ Here you can a display of:
 * your description
 * projects that you have been a part of
 
-Users can also view your profile through the app's search feature
+Users can also view your profile through the app's [search feature](https://github.com/CS450-ECE461/fall2017-team3-web/wiki/Search-Feature)
