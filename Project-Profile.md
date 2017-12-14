@@ -7,6 +7,6 @@ On A project's profile page, you will see:
 * A description of the project
 * The collaborators on the project
 
-Furthermore, you can access collaborators profiles in the collaborators section. 
+Furthermore, you can access collaborator's profiles in the collaborators section. 
 
 There is currently no ability to join projects.
